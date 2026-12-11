@@ -1,0 +1,5 @@
+[
+  {"id":"solana","symbol":"sol","name":"Solana","image":"https://example.invalid/sol.png","current_price":151.2,"price_change_percentage_24h":2.1,"total_volume":3200000000,"market_cap":71000000000},
+  {"id":"bonk","symbol":"bonk","name":"Bonk","image":"https://example.invalid/bonk.png","current_price":0.0000213,"price_change_percentage_24h":-4.2,"total_volume":410000000,"market_cap":1600000000},
+  {"id":"dead-coin","symbol":"dead","name":"Dead","image":null,"current_price":null,"price_change_percentage_24h":null,"total_volume":null,"market_cap":null}
+]
